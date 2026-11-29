@@ -1,0 +1,32 @@
+body {
+    background-color: #eeeeee;
+    font-family: Arial;
+    direction: rtl;
+    text-align: right;
+    margin: 20px;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+  }
